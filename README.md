@@ -1,11 +1,9 @@
-# cpmk3
+# cpmk3 Booking Ticket Pesawat
 
-A new Flutter project.
+Ivan Darmawan
+H1D022042
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
+Ini merupakan proyek CPMK 3 yang berisi 4 halaman utama, search penerbangan, list penerbangan, booking penerbangan, dan ticket penerbangan.
 A few resources to get you started if this is your first Flutter project:
 
 - [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
